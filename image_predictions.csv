@@ -1,0 +1,4 @@
+Image,PCOS_Probability,Prediction
+Normal Image 1,0.5692,PCOS Positive
+Normal Image 2,0.6998,PCOS Positive
+PCOS Infected,0.4033,PCOS Negative
